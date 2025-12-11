@@ -1,0 +1,192 @@
+[
+  {
+    "id": "1",
+    "title": "Drink Water",
+    "time": "08:00 AM",
+    "status": "pending",
+    "longestStreak": 4,
+    "currentStreak": 3,
+    "history": [
+      {
+        "date": "2025-12-04",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-05",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-06",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-07",
+        "status": "missed"
+      },
+      {
+        "date": "2025-12-08",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-09",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-10",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Read 10 Pages",
+    "time": "12:00 PM",
+    "status": "pending",
+    "longestStreak": 3,
+    "currentStreak": 1,
+    "history": [
+      {
+        "date": "2025-12-04",
+        "status": "missed"
+      },
+      {
+        "date": "2025-12-05",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-06",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-07",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-08",
+        "status": "missed"
+      },
+      {
+        "date": "2025-12-09",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-10",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Evening Walk",
+    "time": "06:00 PM",
+    "status": "pending",
+    "longestStreak": 5,
+    "currentStreak": 4,
+    "history": [
+      {
+        "date": "2025-12-04",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-05",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-06",
+        "status": "missed"
+      },
+      {
+        "date": "2025-12-07",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-08",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-09",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-10",
+        "status": "completed"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Meditation",
+    "time": "07:00 AM",
+    "status": "pending",
+    "longestStreak": 6,
+    "currentStreak": 6,
+    "history": [
+      {
+        "date": "2025-12-04",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-05",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-06",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-07",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-08",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-09",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-10",
+        "status": "pending"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Journal Writing",
+    "time": "09:00 PM",
+    "status": "pending",
+    "longestStreak": 3,
+    "currentStreak": 3,
+    "history": [
+      {
+        "date": "2025-12-04",
+        "status": "missed"
+      },
+      {
+        "date": "2025-12-05",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-06",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-07",
+        "status": "missed"
+      },
+      {
+        "date": "2025-12-08",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-09",
+        "status": "completed"
+      },
+      {
+        "date": "2025-12-10",
+        "status": "completed"
+      }
+    ]
+  }
+]
